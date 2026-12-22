@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Graph-Neural-Networks-for-Student-Dropout-Prediction-in-Adaptive-Learning"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Graph-Neural-Networks-for-Student-Dropout-Prediction-in-Adaptive-Learning)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Graph-Neural-Networks-for-Student-Dropout-Prediction-in-Adaptive-Learning"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
